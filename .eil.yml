@@ -1,7 +1,7 @@
 ---
 name: mcp7940
 description: Driver for MCP7940 RTC module
-version: 1.0.3
+version: 1.0.4
 groups:
   - rtc
 code_owners:
